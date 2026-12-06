@@ -1,9 +1,9 @@
 {
     "app_version": "1.16",
     "app_url": "https://raw.githubusercontent.com/AnilGamer87/myfiles/main/sinbad_v1.16.apk",
-    "drm": "https://raw.githubusercontent.com/AnilGamer87/myfiles/main/s14.zip",
-    "drm_verion": "1.14",
-    "drm_name": "s14.zip",
+    "drm": "https://raw.githubusercontent.com/AnilGamer87/myfiles/main/s15.zip",
+    "drm_verion": "1.15",
+    "drm_name": "s15.zip",
     "games": [
         {
             "name": "PUBGM GLOBAL",
