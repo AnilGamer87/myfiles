@@ -1,0 +1,39 @@
+{
+    "app_version": "1.0",
+    "app_url": "https://raw.githubusercontent.com/AnilGamer87/myfiles/main/mvp1.0.apk",
+    "drm": "https://raw.githubusercontent.com/AnilGamer87/myfiles/main/mvp1.zip",
+    "drm_verion": "1.1",
+    "drm_name": "mvp1.zip",
+    "games": [
+        {
+            "name": "PUBGM GLOBAL",
+            "package": "com.tencent.ig",
+            "deskripsi": "Faltu game waste of time",
+            "status": true
+        },
+        {
+            "name": "PUBGM KOREA",
+            "package": "com.pubg.krmobile",
+            "deskripsi": "Faltu game waste of time",
+            "status": true
+        },
+        {
+            "name": "PUBGM VIETNAM",
+            "package": "com.vng.pubgmobile",
+            "deskripsi": "Faltu game waste of time",
+            "status": true
+        },
+        {
+            "name": "PUBGM TAIWAN",
+            "package": "com.rekoo.pubgm",
+            "deskripsi": "Faltu game waste of time",
+            "status": true
+        },
+        {
+            "name": "PUBGM FLASH",
+            "package": "com.tencent.igfit",
+            "deskripsi": "Faltu game waste of time",
+            "status": true
+        }
+    ]
+}
